@@ -16,7 +16,8 @@ Durum işaretleri: `[x]` yapıldı, `[ ]` sırada.
    - Kavram: 1'den 5'e saymak, nesne ile sayıyı eşlemek
    - İlk 3 sn: Fıstık yuvasının deliğinden bakarken kafasına "tok" diye bir fındık düşer.
    - Özet: Fıstık kış için 5 fındık arar; taş, gölet, mantarlar ve uzun ağaçta birer fındık bulup her seferinde baştan sayar, Bulut her sayıya dönüşür.
-   - Durum: 30.11.2026'da bulutta üretildi (5:00), bolum02/ klasöründe. Shorts: bolum02_shorts.mp4.
+   - Durum: 30.11.2026'da bulutta üretildi (5:02), bolum02/ klasöründe. GİZLİ yüklendi: https://youtu.be/guMsOfHWpK4 ; Shorts (37 sn) GİZLİ: https://youtu.be/_vLQ0ePv0jQ
+   - Kapak (bolum02/kapak.png) yüklenemedi: kanal özel kapak yetkisi yok (telefon doğrulaması gerekli, youtube.com/verify).
    - Göndermeler: 1. bölümdeki renkler ("kırmızı uğur böceği", "kırmızı şapkalı mantar").
 
 3. [ ] **Şekiller**
@@ -88,4 +89,6 @@ Durum işaretleri: `[x]` yapıldı, `[ ]` sırada.
 
 ## Yayın takvimi notları
 
-- Bölüm 2 (Kaç Tane Fındık?): yayına alınacak: VIDEO_ID_BEKLIYOR, 01.12.2026 Salı 18:00
+- Bölüm 2 (Kaç Tane Fındık?): yayına alınacak: guMsOfHWpK4, 01.12.2026 Salı 18:00 (ses lisansı netleşmeden public yapılmaz)
+- Bölüm 2 Shorts: yayına alınacak: _vLQ0ePv0jQ, 01.12.2026 Salı 18:00 sonrası (aynı ses koşulu)
+- Ses notu: Coqui Türkçe Glow-TTS (MIT etiketli, eğitim verisi kaynağı doğrulanamadı). Ayrıntı: uretim/README.md
