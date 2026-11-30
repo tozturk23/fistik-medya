@@ -127,7 +127,7 @@ def camera(z, dist, lens=50):
     cam.rotation_euler = (math.radians(88), 0, 0); cam.data.lens = lens
     return cam
 
-def set_state(ch, t, agiz, goz, ziplama=None):
+def set_state(ch, t, agiz, goz, ziplama=None, salla=None):
     """t: döngü ilerlemesi 0..1. agiz: 0 kapali, 1 yari, 2 acik. goz: 0 acik, 1 kapali."""
     nefes = math.sin(t * 2 * math.pi)
     ch["govde"].scale = (1 + 0.015 * nefes, 1 + 0.015 * nefes, 1 + 0.025 * nefes)
@@ -142,6 +142,9 @@ def set_state(ch, t, agiz, goz, ziplama=None):
         ch["govde"].scale = (1 - 0.06 * h + (0.08 if ziplama in (0, 1) else 0), 1, 1 + 0.08 * h)
         for s, k in ch["kol"].items():
             k.rotation_euler = (0, -1.2 * s * h, 0)
+    if salla is not None and ch["kol"]:
+        k = ch["kol"][1]
+        k.rotation_euler = (0, -2.6 + 0.35 * math.sin(salla * 2 * math.pi * 2), 0)
     ic, dil = ch["agiz"]
     acik = [0.015, 0.05, 0.09][agiz]
     ic.scale.z = acik * (1.1 if ch["root"].name == "Bulut" else 1.0)
@@ -164,7 +167,14 @@ def render_lib(ch, out, prefix):
             sc.render.filepath = f"{out}/{prefix}_zipla{i:02d}.png"
             bpy.ops.render.render(write_still=True)
 
-if KIM == "fistik":
+if KIM == "fistik_salla":
+    ch = build_fistik(); setup_render(540, 720); camera(1.05, 6.5, 55)
+    os.makedirs(OUT, exist_ok=True)
+    for i in range(12):
+        for agiz in range(3):
+            set_state(ch, i / 12, agiz, 0, salla=i / 12)
+            sc.render.filepath = f"{OUT}/fistik_salla{i:02d}_a{agiz}.png"; bpy.ops.render.render(write_still=True)
+elif KIM == "fistik":
     ch = build_fistik(); setup_render(540, 720); camera(1.05, 6.5, 55)
     render_lib(ch, OUT, "fistik")
 elif KIM == "bulut":

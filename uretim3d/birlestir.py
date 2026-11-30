@@ -30,16 +30,43 @@ def spr(name, scale):
         cache[k] = im.resize((int(im.width * scale), int(im.height * scale)), Image.LANCZOS)
     return cache[k]
 
+tcache = {}
+def tint(im, rgb):
+    key = (id(im), tuple(round(x, 2) for x in rgb))
+    if rgb == (1.0, 1.0, 1.0) or max(abs(x - 1) for x in rgb) < 0.01:
+        return im
+    if key not in tcache:
+        a = np.asarray(im).astype(np.float32)
+        lum = a[..., :3].mean(-1, keepdims=True) / 255.0
+        col = np.array(rgb, np.float32)[None, None, :] * 255.0
+        # açık tonlar renge döner, koyu (göz, ağız) korunur
+        w = np.clip((lum - 0.55) / 0.35, 0, 1)
+        a[..., :3] = a[..., :3] * (1 - w) + (col * (0.55 + 0.45 * lum)) * w
+        tcache[key] = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), "RGBA")
+    return tcache[key]
+
 def build(senaryo, bg_path, out_mp4, sessizlik=0.35):
     # sesleri birleştir
-    seg, rms_all, who_all = [], [], []
-    for kim, wav in senaryo:
+    seg, rms_all, who_all, opt_all = [], [], [], []
+    for item in senaryo:
+        kim, wav = item[0], item[1]
+        opt = item[2] if len(item) > 2 else {}
         rms, sr = wav_frames(wav)
         pad = int(sessizlik * FPS)
         rms_all += list(rms) + [0] * pad
         who_all += [kim] * len(rms) + [None] * pad
+        opt_all += [opt] * (len(rms) + pad)
         seg.append((wav, sessizlik))
     n = len(rms_all)
+    # Bulut rengi: her satırın "bulut_renk" seçeneği, 12 karede yumuşak geçiş
+    hedef = [None] * n; cur = (1.0, 1.0, 1.0)
+    for i in range(n):
+        if "bulut_renk" in opt_all[i]:
+            cur = tuple(opt_all[i]["bulut_renk"])
+        hedef[i] = cur
+    renk = []; c = (1.0, 1.0, 1.0)
+    for i in range(n):
+        c = tuple(c[k] + (hedef[i][k] - c[k]) * 0.12 for k in range(3)); renk.append(c)
     bg = Image.open(bg_path).convert("RGBA").resize((W, H))
     from PIL import ImageDraw, ImageFilter
     gl = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(gl)
@@ -62,14 +89,19 @@ def build(senaryo, bg_path, out_mp4, sessizlik=0.35):
         # Bulut
         ag = mouth_level(rms_all[i]) if who_all[i] == "bulut" else 0
         g = 1 if i in blink["bulut"] else 0
-        im = spr(f"bulut_nefes{t:02d}_a{ag}_g{g}", 0.95)
+        im = tint(spr(f"bulut_nefes{t:02d}_a{ag}_g{g}", 0.95), renk[i])
         y = int(-60 + 12 * math.sin(i / FPS * 2.4))
         fr.alpha_composite(im, (600, y))
         # Fıstık
         ag = mouth_level(rms_all[i]) if who_all[i] == "fistik" else 0
         g = 1 if i in blink["fistik"] else 0
         hop = next((i - h for h in hop_start if 0 <= i - h < 12), None)
-        name = f"fistik_zipla{hop:02d}" if hop is not None and ag == 0 else f"fistik_nefes{t:02d}_a{ag}_g{g}"
+        if opt_all[i].get("fistik_poz") == "salla":
+            name = f"fistik_salla{t:02d}_a{ag}"
+        elif hop is not None and ag == 0:
+            name = f"fistik_zipla{hop:02d}"
+        else:
+            name = f"fistik_nefes{t:02d}_a{ag}_g{g}"
         im = spr(name, 0.95)
         fr.alpha_composite(im, (120, H - im.height + 40))
         ff.stdin.write(fr.convert("RGB").tobytes())
