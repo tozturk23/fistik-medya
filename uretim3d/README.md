@@ -11,6 +11,9 @@ Tamamen bulut ortamında, ücretsiz ve ticari kullanıma uygun araçlarla çalı
   - Kurulum: `pip install torch torchaudio "coqui-tts[codec]" six` (PyPI). Metin Türkçe küçük harfe çevrilir (`say.py`).
   - Karakter sesleri: Fıstık `asetrate=22050*1.22,aresample=48000,atempo=0.92`, Bulut `asetrate=22050*0.92,aresample=48000`, ikisine de `loudnorm=I=-16`.
 
+## Ses kalite kontrolü (zorunlu)
+`ses_puanla.py` ile her repliği ölç: DNSMOS p808 doğallık + Whisper ile duyulan metin. Ölçümler (30.11): Okur ham 3,65; Coqui (asetrate kaydırmalı) 3,66; Okur +%20 perde 2,79. Perde kaydırma doğallığı belirgin düşürüyor; karakterleri ayırmak için tınısı zaten farklı sesler tercih et. p808 < 3,3 olan repliği yeniden üret.
+
 ## Akış
 1. `karakter.py -- fistik sprite/` ve `-- bulut sprite/`: sprite kütüphanesi (saydam PNG; nefes 12 kare x ağız 3 x göz 2, Fıstık zıplama 12 kare). Hazır olanlar `sprite/` klasöründe, karakter değişmedikçe yeniden render gerekmez (~40 dk).
 2. `arkaplan.py -- cikti.png`: sahne başına bir kez arka plan (~1,5 dk). Yeni mekân = yeni arka plan scripti.
