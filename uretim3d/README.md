@@ -1,0 +1,26 @@
+# Fıstık ile Bulut: bulutta 3D üretim hattı (bilgisayarsız)
+
+Tamamen bulut ortamında, ücretsiz ve ticari kullanıma uygun araçlarla çalışır. Taha'nın bilgisayarı kullanılmaz.
+
+## Bileşenler
+- **Blender 5.3** (`pip install bpy`, GPL; render çıktısı serbest). Cycles CPU.
+- **Ses**: Coqui Türkçe Glow-TTS + HiFiGAN (Fatih Akademi, **MIT**). GitHub releases'ten indirilir:
+  - https://github.com/coqui-ai/TTS/releases/download/v0.6.1_models/tts_models--tr--common-voice--glow-tts.zip
+  - https://github.com/coqui-ai/TTS/releases/download/v0.6.1_models/vocoder_models--tr--common-voice--hifigan.zip
+  - Kurulum: `pip install torch torchaudio "coqui-tts[codec]" six` (PyPI). Metin Türkçe küçük harfe çevrilir (`say.py`).
+  - Karakter sesleri: Fıstık `asetrate=22050*1.22,aresample=48000,atempo=0.92`, Bulut `asetrate=22050*0.92,aresample=48000`, ikisine de `loudnorm=I=-16`.
+
+## Akış
+1. `karakter.py -- fistik sprite/` ve `-- bulut sprite/`: sprite kütüphanesi (saydam PNG; nefes 12 kare x ağız 3 x göz 2, Fıstık zıplama 12 kare). Hazır olanlar `sprite/` klasöründe, karakter değişmedikçe yeniden render gerekmez (~40 dk).
+2. `arkaplan.py -- cikti.png`: sahne başına bir kez arka plan (~1,5 dk). Yeni mekân = yeni arka plan scripti.
+3. `say.py metin.txt onek`: her satır bir wav.
+4. `birlestir.py senaryo.json`: sprite + arka plan + ses -> mp4. Ağız ses şiddetine göre açılır, göz kırpma ve nefes otomatik. 18 sn video ~5 sn'de birleşir.
+
+## Ölçümler (2 çekirdek bulut CPU)
+- Doğrudan Cycles render: ~5 sn/kare (5 dk bölüm saatler sürer) -> bu yüzden sprite yöntemi.
+- EEVEE/Workbench bulutta açılmıyor (GL yok).
+
+## Sonraki geliştirmeler
+- Daha fazla poz: yürüme, el sallama, işaret etme, sevinç; Bulut'un renk/şekil dönüşümleri (renk sprite'ları).
+- Kamera çeşitliliği: yakın plan sprite seti, sahne arası geçişler.
+- Müziğe göre kesme, ilk 3 saniye kancası, 9:16 Shorts kırpımı.
