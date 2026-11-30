@@ -174,7 +174,12 @@ def mix(total, voices, effects, mus, duck_db=-8):
     for t, a in voices:
         i = int(t*SR); v[i:i + len(a)] += a[:N - i]
     for t, a, g in effects:
-        i = int(t*SR); e[i:i + len(a)] += (a*g)[:N - i]
+        # 30.11: her efekt konuşmanın ~12 dB altına sabitlenir (RMS -32 dBFS * kazanç, tepe en fazla -12 dBFS)
+        r = np.sqrt(np.mean(a**2)) + 1e-9
+        b = a * (10**(-32/20) / r) * min(g, 1.0)
+        pk = np.abs(b).max() + 1e-9
+        if pk > 10**(-12/20): b *= 10**(-12/20) / pk
+        i = int(t*SR); e[i:i + len(b)] += b[:N - i]
     # ducking zarfı
     act = np.zeros(N);
     for t, a in voices:
@@ -182,7 +187,7 @@ def mix(total, voices, effects, mus, duck_db=-8):
     k = int(SR*0.25); act = np.convolve(act, np.ones(k)/k, mode='same')
     duck = 10**(duck_db*act/20)
     m = np.zeros(N); m[:min(N, len(mus))] = mus[:N]
-    out = v + e*0.8 + m*duck
+    out = v + e*duck + m*duck
     pk = np.abs(out).max()
     if pk > 0.97: out *= 0.97/pk
     return out[:int(total*SR)]
