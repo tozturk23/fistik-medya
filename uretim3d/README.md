@@ -4,7 +4,8 @@ Tamamen bulut ortamında, ücretsiz ve ticari kullanıma uygun araçlarla çalı
 
 ## Bileşenler
 - **Blender 5.3** (`pip install bpy`, GPL; render çıktısı serbest). Cycles CPU.
-- **Ses**: Coqui Türkçe Glow-TTS + HiFiGAN (Fatih Akademi, **MIT**). GitHub releases'ten indirilir:
+- **Ses (VARSAYILAN, 30.11)**: Okur TTS (kod Apache-2.0, ağırlıklar CC BY 4.0, ticari serbest). Kod: `git clone https://github.com/ahmethakanbesel/okur-tts` + `pip install -e .`; ağırlıklar: `https://huggingface.co/ahakan/okur-tts/resolve/main/onnx/<dosya>` (config.json, decoder.8f42fa31155e.onnx, sample.3c2a91ee5faa.onnx, text.6a21984ac693.onnx) -> `release/onnx/`. Kullanım: `okur_say.py metin.txt onek hiz`. Fıstık: hız 1.05 + `rubberband=pitch=1.2:formant=preserved,highpass=f=80,loudnorm=I=-16`; Bulut: hız 0.9 + `rubberband=pitch=0.96:formant=preserved,highpass=f=70,loudnorm=I=-16`. CC BY gereği her video açıklamasına ekle: "Seslendirme: Okur TTS (Ahmet Hakan Beşel), CC BY 4.0".
+- **Yedek ses**: Coqui Türkçe Glow-TTS + HiFiGAN (Fatih Akademi, **MIT**). GitHub releases'ten indirilir:
   - https://github.com/coqui-ai/TTS/releases/download/v0.6.1_models/tts_models--tr--common-voice--glow-tts.zip
   - https://github.com/coqui-ai/TTS/releases/download/v0.6.1_models/vocoder_models--tr--common-voice--hifigan.zip
   - Kurulum: `pip install torch torchaudio "coqui-tts[codec]" six` (PyPI). Metin Türkçe küçük harfe çevrilir (`say.py`).
