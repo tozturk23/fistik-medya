@@ -29,3 +29,8 @@ Tamamen bulut ortamında, ücretsiz ve ticari kullanıma uygun araçlarla çalı
 - Daha fazla poz: yürüme, el sallama, işaret etme, sevinç; Bulut'un renk/şekil dönüşümleri (renk sprite'ları).
 - Kamera çeşitliliği: yakın plan sprite seti, sahne arası geçişler.
 - Müziğe göre kesme, ilk 3 saniye kancası, 9:16 Shorts kırpımı.
+
+## 04.12.2026 eklemeleri
+- `birlestir2.py senaryo.json`: birlestir.py + kamera hareketi, Fıstık zıplaması, Bulut salınımı, kavram POP sembolü (`pop` seçeneği), 1920x1080. Sprite yolu: `SPRITE_DIR` veya `uretim3d/sprite`.
+- `kalite_kapisi.py video.mp4 --puanlar puanlar.tsv --baslik "..." --aciklama a.txt`: yayından önce ZORUNLU; çıkış 1 ise yayın yok. Eşikler ve hedefler: atolye/marka.md.
+- Ağ notu: huggingface.co engelliyse Yazgı kurulamaz (04.12'de oldu); PyPI ve GitHub erişilebilir.
