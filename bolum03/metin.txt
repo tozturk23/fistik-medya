@@ -1,0 +1,65 @@
+Fıstık: Aa! Kapım nerede?
+Bulut: Fıstık, ne oldu?
+Fıstık: Dün gece rüzgâr esti. Yuvamın kapısını uçurmuş! Kapısız yuvada nasıl uyurum?
+Bulut: Merak etme, birlikte buluruz. Sen de bize yardım eder misin, küçük dostum?
+Fıstık: Merhaba! Ben Fıstık.
+Bulut: Ben de Bulut. Geçen sefer beş fındık saymıştık, hatırlıyor musun?
+Fıstık: Evet! Fındıklar yuvamda duruyor. Ama kapı olmazsa üşürler!
+Bulut: Kapın nasıldı? Hangi şekildeydi?
+Fıstık: Yuvarlaktı! Tıpkı bir top gibi.
+Bulut: Yuvarlak şeklin adı daire. Bak, ben bir daire oldum.
+Fıstık: Daire! Köşesi yok, dönüp duruyor.
+Bulut: Sen de parmağınla havada bir daire çizer misin?
+Fıstık: Çok güzel çizdin! Hadi, kapıyı aramaya gidelim.
+Fıstık: Şuraya bak! Çimenlerin arasında bir şey var.
+Bulut: Bu bir pencere. Ama yuvarlak mı?
+Fıstık: Hayır! Bunun köşeleri var. Bir, iki, üç, dört köşe.
+Bulut: Dört köşesi ve dört eşit kenarı olan şeklin adı kare. Bak, ben bir kare oldum.
+Fıstık: Kare! Mavi bir kare.
+Bulut: Bu kare pencere senin kapın mı?
+Fıstık: Hayır, kapım yuvarlaktı. Ama pencereyi de yuvama takarım. İçeri güneş girer!
+Bulut: Ne güzel fikir. Pencereyi alalım, aramaya devam edelim.
+Fıstık: Kare pencere aldık. Şimdi kapıyı bulalım!
+Fıstık: Vay! Şu taşın yanında sivri bir şey duruyor.
+Bulut: Kaç köşesi var? Haydi birlikte sayalım.
+Fıstık: Bir!
+Fıstık: İki!
+Fıstık: Üç!
+Bulut: Üç köşesi olan şeklin adı üçgen. Bak, ben bir üçgen oldum.
+Fıstık: Üçgen! Tıpkı bir çatı gibi.
+Bulut: Bu üçgen çatı senin kapın mı?
+Fıstık: Hayır! Kapım yuvarlaktı. Ama çatı yağmurda yuvamı korur.
+Bulut: Ben yağmur yağdırınca sen kuru kalırsın. Çatıyı da alalım.
+Fıstık: Kare pencere, üçgen çatı. Ama hâlâ kapı yok.
+Bulut: Yukarıdan bakayım. Ben yüksekte süzülürüm, her yeri görürüm.
+Bulut: Gölün yanında yuvarlak, kahverengi bir şey görüyorum!
+Fıstık: Yuvarlak mı? Daire mi?
+Bulut: Sen söyle, küçük dostum. Bu hangi şekil?
+Fıstık: Daire! Bu benim kapım!
+Bulut: Buldun! Rüzgâr onu buraya kadar yuvarlamış.
+Fıstık: Çünkü daire yuvarlanır! Kare yuvarlanmaz, üçgen de yuvarlanmaz.
+Bulut: Doğru! Köşesi olmayan daire tekerlek gibi döner.
+Fıstık: Hadi kapıyı yuvama yuvarlayalım!
+Fıstık: Kapımı taktım. Daire kapı!
+Fıstık: Yanına kare pencereyi koyuyorum.
+Fıstık: Tepesine de üçgen çatıyı!
+Bulut: Yuvan eskisinden de güzel oldu.
+Fıstık: Bulut, yuvamda kaç şekil var? Sen de say!
+Fıstık: Bir!
+Fıstık: İki!
+Fıstık: Üç!
+Bulut: Üç şekil! Daire, kare ve üçgen.
+Bulut: Şimdi bir oyun oynayalım. Ben şekle dönüşeceğim, sen adını söyle.
+Bulut: Bu hangi şekil?
+Fıstık: Üçgen!
+Bulut: Peki bu?
+Fıstık: Daire!
+Bulut: Ya bu?
+Fıstık: Kare!
+Bulut: Hepsini bildin. Çok güzel!
+Fıstık: Akşam oldu. Yuvamda fındıklarım, kapım, penceremle sıcacık uyuyacağım.
+Bulut: Rüzgâr esse de artık kapın sağlam.
+Fıstık: Bugün üç şekil öğrendik: daire, kare ve üçgen.
+Bulut: Evinde de şekil ara. Tabak hangi şekil? Pencere hangi şekil?
+Fıstık: Bir sonraki maceramızda görüşmek üzere. Hoşça kal!
+Bulut: Hoşça kal!

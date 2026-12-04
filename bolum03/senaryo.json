@@ -1,0 +1,458 @@
+{
+"bolum": 3,
+"baslik_taslak": "Kapı Hangi Şekil? Daire, Kare, Üçgen | Fıstık ile Bulut",
+"arkaplan": "uretim3d/arkaplan_cayir.png",
+"not": "wav yolları üretimde eklenir (ses.tts). bekle = çocuğun cevap süresi.",
+"satirlar": [
+[
+"fistik",
+"Aa! Kapım nerede?",
+{
+"fistik_poz": "salla"
+}
+],
+[
+"bulut",
+"Fıstık, ne oldu?",
+{
+"pop": {
+"sekil": "daire",
+"renk": "#E8504A"
+}
+}
+],
+[
+"fistik",
+"Dün gece rüzgâr esti. Yuvamın kapısını uçurmuş! Kapısız yuvada nasıl uyurum?",
+{}
+],
+[
+"bulut",
+"Merak etme, birlikte buluruz. Sen de bize yardım eder misin, küçük dostum?",
+{
+"bekle": 1.2
+}
+],
+[
+"fistik",
+"Merhaba! Ben Fıstık.",
+{
+"fistik_poz": "salla"
+}
+],
+[
+"bulut",
+"Ben de Bulut. Geçen sefer beş fındık saymıştık, hatırlıyor musun?",
+{
+"pop": {
+"sekil": "daire",
+"renk": "#C98A4B",
+"adet": 5
+}
+}
+],
+[
+"fistik",
+"Evet! Fındıklar yuvamda duruyor. Ama kapı olmazsa üşürler!",
+{}
+],
+[
+"bulut",
+"Kapın nasıldı? Hangi şekildeydi?",
+{}
+],
+[
+"fistik",
+"Yuvarlaktı! Tıpkı bir top gibi.",
+{}
+],
+[
+"bulut",
+"Yuvarlak şeklin adı daire. Bak, ben bir daire oldum.",
+{
+"pop": {
+"sekil": "daire",
+"renk": "#E8504A"
+}
+}
+],
+[
+"fistik",
+"Daire! Köşesi yok, dönüp duruyor.",
+{}
+],
+[
+"bulut",
+"Sen de parmağınla havada bir daire çizer misin?",
+{
+"bekle": 1.6
+}
+],
+[
+"fistik",
+"Çok güzel çizdin! Hadi, kapıyı aramaya gidelim.",
+{}
+],
+[
+"fistik",
+"Şuraya bak! Çimenlerin arasında bir şey var.",
+{}
+],
+[
+"bulut",
+"Bu bir pencere. Ama yuvarlak mı?",
+{
+"bekle": 1.2
+}
+],
+[
+"fistik",
+"Hayır! Bunun köşeleri var. Bir, iki, üç, dört köşe.",
+{
+"pop": {
+"sekil": "kare",
+"renk": "#4A90D9"
+}
+}
+],
+[
+"bulut",
+"Dört köşesi ve dört eşit kenarı olan şeklin adı kare. Bak, ben bir kare oldum.",
+{
+"pop": {
+"sekil": "kare",
+"renk": "#4A90D9"
+},
+"bulut_renk": [
+0.55,
+0.75,
+1.0
+]
+}
+],
+[
+"fistik",
+"Kare! Mavi bir kare.",
+{}
+],
+[
+"bulut",
+"Bu kare pencere senin kapın mı?",
+{
+"bekle": 1.2
+}
+],
+[
+"fistik",
+"Hayır, kapım yuvarlaktı. Ama pencereyi de yuvama takarım. İçeri güneş girer!",
+{}
+],
+[
+"bulut",
+"Ne güzel fikir. Pencereyi alalım, aramaya devam edelim.",
+{
+"bulut_renk": [
+1.0,
+1.0,
+1.0
+]
+}
+],
+[
+"fistik",
+"Kare pencere aldık. Şimdi kapıyı bulalım!",
+{}
+],
+[
+"fistik",
+"Vay! Şu taşın yanında sivri bir şey duruyor.",
+{}
+],
+[
+"bulut",
+"Kaç köşesi var? Haydi birlikte sayalım.",
+{
+"bekle": 0.8
+}
+],
+[
+"fistik",
+"Bir!",
+{}
+],
+[
+"fistik",
+"İki!",
+{}
+],
+[
+"fistik",
+"Üç!",
+{
+"pop": {
+"sekil": "ucgen",
+"renk": "#F2C14E"
+}
+}
+],
+[
+"bulut",
+"Üç köşesi olan şeklin adı üçgen. Bak, ben bir üçgen oldum.",
+{
+"pop": {
+"sekil": "ucgen",
+"renk": "#F2C14E"
+},
+"bulut_renk": [
+1.0,
+0.9,
+0.5
+]
+}
+],
+[
+"fistik",
+"Üçgen! Tıpkı bir çatı gibi.",
+{}
+],
+[
+"bulut",
+"Bu üçgen çatı senin kapın mı?",
+{
+"bekle": 1.2
+}
+],
+[
+"fistik",
+"Hayır! Kapım yuvarlaktı. Ama çatı yağmurda yuvamı korur.",
+{}
+],
+[
+"bulut",
+"Ben yağmur yağdırınca sen kuru kalırsın. Çatıyı da alalım.",
+{
+"bulut_renk": [
+1.0,
+1.0,
+1.0
+]
+}
+],
+[
+"fistik",
+"Kare pencere, üçgen çatı. Ama hâlâ kapı yok.",
+{}
+],
+[
+"bulut",
+"Yukarıdan bakayım. Ben yüksekte süzülürüm, her yeri görürüm.",
+{}
+],
+[
+"bulut",
+"Gölün yanında yuvarlak, kahverengi bir şey görüyorum!",
+{}
+],
+[
+"fistik",
+"Yuvarlak mı? Daire mi?",
+{}
+],
+[
+"bulut",
+"Sen söyle, küçük dostum. Bu hangi şekil?",
+{
+"bekle": 1.6
+}
+],
+[
+"fistik",
+"Daire! Bu benim kapım!",
+{
+"pop": {
+"sekil": "daire",
+"renk": "#B5743A"
+}
+}
+],
+[
+"bulut",
+"Buldun! Rüzgâr onu buraya kadar yuvarlamış.",
+{}
+],
+[
+"fistik",
+"Çünkü daire yuvarlanır! Kare yuvarlanmaz, üçgen de yuvarlanmaz.",
+{}
+],
+[
+"bulut",
+"Doğru! Köşesi olmayan daire tekerlek gibi döner.",
+{}
+],
+[
+"fistik",
+"Hadi kapıyı yuvama yuvarlayalım!",
+{}
+],
+[
+"fistik",
+"Kapımı taktım. Daire kapı!",
+{
+"pop": {
+"sekil": "daire",
+"renk": "#B5743A"
+}
+}
+],
+[
+"fistik",
+"Yanına kare pencereyi koyuyorum.",
+{
+"pop": {
+"sekil": "kare",
+"renk": "#4A90D9"
+}
+}
+],
+[
+"fistik",
+"Tepesine de üçgen çatıyı!",
+{
+"pop": {
+"sekil": "ucgen",
+"renk": "#F2C14E"
+}
+}
+],
+[
+"bulut",
+"Yuvan eskisinden de güzel oldu.",
+{}
+],
+[
+"fistik",
+"Bulut, yuvamda kaç şekil var? Sen de say!",
+{
+"bekle": 0.8
+}
+],
+[
+"fistik",
+"Bir!",
+{}
+],
+[
+"fistik",
+"İki!",
+{}
+],
+[
+"fistik",
+"Üç!",
+{}
+],
+[
+"bulut",
+"Üç şekil! Daire, kare ve üçgen.",
+{
+"pop": {
+"sekil": "daire",
+"renk": "#E8504A"
+}
+}
+],
+[
+"bulut",
+"Şimdi bir oyun oynayalım. Ben şekle dönüşeceğim, sen adını söyle.",
+{}
+],
+[
+"bulut",
+"Bu hangi şekil?",
+{
+"pop": {
+"sekil": "ucgen",
+"renk": "#F2C14E"
+},
+"bekle": 1.6
+}
+],
+[
+"fistik",
+"Üçgen!",
+{}
+],
+[
+"bulut",
+"Peki bu?",
+{
+"pop": {
+"sekil": "daire",
+"renk": "#E8504A"
+},
+"bekle": 1.6
+}
+],
+[
+"fistik",
+"Daire!",
+{}
+],
+[
+"bulut",
+"Ya bu?",
+{
+"pop": {
+"sekil": "kare",
+"renk": "#4A90D9"
+},
+"bekle": 1.6
+}
+],
+[
+"fistik",
+"Kare!",
+{}
+],
+[
+"bulut",
+"Hepsini bildin. Çok güzel!",
+{}
+],
+[
+"fistik",
+"Akşam oldu. Yuvamda fındıklarım, kapım, penceremle sıcacık uyuyacağım.",
+{}
+],
+[
+"bulut",
+"Rüzgâr esse de artık kapın sağlam.",
+{}
+],
+[
+"fistik",
+"Bugün üç şekil öğrendik: daire, kare ve üçgen.",
+{}
+],
+[
+"bulut",
+"Evinde de şekil ara. Tabak hangi şekil? Pencere hangi şekil?",
+{
+"bekle": 1.4
+}
+],
+[
+"fistik",
+"Bir sonraki maceramızda görüşmek üzere. Hoşça kal!",
+{
+"fistik_poz": "salla"
+}
+],
+[
+"bulut",
+"Hoşça kal!",
+{}
+]
+]
+}
