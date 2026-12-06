@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      /* Placeholders: replace all three with the film's own palette and display face. */
+      :root {
+        --ground: #bfe8ff;
+        --ink: #ffffff;
+        --font-display: sans-serif;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--ground);
+      }
+      #root {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: var(--font-display);
+      }
+      #title {
+        color: var(--ink);
+        font-size: 72px;
+        font-weight: 600;
+        letter-spacing: -0.03em;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="8" data-width="1920" data-height="1080">
+<div id="sky" style="position:absolute;inset:0;background:linear-gradient(#8fd3ff,#e8f8ff 60%,#9fdc7a 60%,#6cc24a)"></div>
+<div id="sun" style="position:absolute;left:1500px;top:80px;width:200px;height:200px;border-radius:50%;background:#ffd84a"></div>
+<img id="b" src="assets/b.png" style="position:absolute;left:1000px;top:250px;width:520px"/>
+<img id="f" src="assets/f.png" style="position:absolute;left:300px;top:380px;width:520px"/>
+<div id="shape" style="position:absolute;left:1180px;top:130px;width:140px;height:140px;background:#ff5a5a;border-radius:50%;opacity:0"></div>
+<h1 id="title" style="position:absolute;left:0;right:0;top:40px;text-align:center;font-size:120px;font-weight:800;color:#ff8a1f;text-shadow:0 8px 0 #fff;opacity:0">Daire!</h1>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#f",{y:60,scaleY:.8},{y:0,scaleY:1,duration:.5,ease:"back.out(2)"},0);
+tl.fromTo("#b",{x:900,opacity:0},{x:0,opacity:1,duration:1,ease:"power3.out"},.3);
+for(let i=0;i<4;i++){tl.to("#f",{y:-90,scaleY:1.08,duration:.28,ease:"power2.out"},1.5+i*1.4).to("#f",{y:0,scaleY:.92,duration:.22,ease:"power2.in"}).to("#f",{scaleY:1,duration:.15});}
+tl.to("#b",{y:-25,duration:1.2,yoyo:true,repeat:5,ease:"sine.inOut"},1.3);
+tl.fromTo("#title",{opacity:0,scale:.3,rotation:-8},{opacity:1,scale:1,rotation:0,duration:.5,ease:"elastic.out(1,.5)"},2);
+tl.fromTo("#shape",{opacity:0,scale:0},{opacity:1,scale:1.4,duration:.5,ease:"back.out(3)"},2.6);
+tl.to("#b",{scaleX:.9,scaleY:1.15,filter:"hue-rotate(320deg) saturate(2)",duration:.6,ease:"power2.inOut"},3.2);
+tl.to("#shape",{rotation:360,x:-500,y:350,duration:1.5,ease:"power2.inOut"},4.5);
+tl.to("#sun",{y:20,duration:2,yoyo:true,repeat:3,ease:"sine.inOut"},0);
+window.__timelines["main"]=tl;tl.seek(0);
+</script>
+</body>
+</html>
