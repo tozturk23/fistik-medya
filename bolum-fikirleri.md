@@ -25,6 +25,7 @@ Durum işaretleri: `[x]` yapıldı, `[ ]` sırada.
    - İlk 3 sn: Fıstık yuvasına koşar, kapı yerinde yok; boş deliğe şaşkın bakar. Bulut'un önünde kırmızı bir daire belirir.
    - Özet: Rüzgâr Fıstık'ın yuvarlak kapısını uçurmuş; çayırda kare pencere, üçgen çatı ve sonunda yuvarlak kapıyı bulurlar.
    - 04.12.2026: üretilemedi (huggingface.co ağ engeli, Yazgı TTS kurulamadı). Ayrıntı: gelisim/uretim-gunlugu.md
+   - 08.12.2026: yine üretilemedi (aynı engel). Ön kontrol kapısı eklendi: uretim3d/on_kontrol.py
 
 4. [ ] **Şarkı: "Renk Renk Bulut"**
    - Kavram: renkleri şarkıyla pekiştirme
@@ -91,6 +92,7 @@ Durum işaretleri: `[x]` yapıldı, `[ ]` sırada.
 ## Yayın takvimi notları
 
 - 04.12.2026 Cuma: Bölüm 3 yayınlanamadı (ses aracı erişimi). Erişim açılınca ilk koşuda üretilir.
+- 08.12.2026 Salı: Bölüm 3 yine yayınlanamadı (aynı erişim engeli).
 
 - Bölüm 2 (Kaç Tane Fındık?): yayına alınacak: guMsOfHWpK4, 01.12.2026 Salı 18:00 (ses lisansı netleşmeden public yapılmaz)
 - Bölüm 2 Shorts: yayına alınacak: _vLQ0ePv0jQ, 01.12.2026 Salı 18:00 sonrası (aynı ses koşulu)

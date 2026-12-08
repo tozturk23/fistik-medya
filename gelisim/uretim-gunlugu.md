@@ -13,3 +13,12 @@
   - DNSMOS: ölçülemedi (ses yok).
 - Hazır: bolum03/senaryo.json + metin.txt (65 replik, 378 kelime, tahmini 4:30-4:50), atolye/marka.md, referans/ kimlik ve oran sayfası.
 - Sonraki koşu: erişim açıksa önce Bölüm 3 (backlog madde 1).
+
+## 08.12.2026 Salı: Bölüm 3 (Şekiller: Kayıp Kapı) YİNE YAYINLANMADI
+- Neden: huggingface.co hâlâ ağ politikasıyla engelli (403). Yazgı TTS kurulamadı; github.com sayfaları ve hf-mirror da kapalı, PyPI'de yazgi-tts yok.
+  Kötü sesle (Coqui) yayın, 1 numaralı şikayeti ("Türkçe ses kötü") geri getireceği için yapılmadı.
+- Uygulanan iyileştirme (kod, test edildi): uretim3d/on_kontrol.py ÖN KONTROL KAPISI (hatalar.md 2. kayıt). Test: çıkış 1, "ENGEL" (doğru).
+  Kapı, Taha bir kaynak sağladığında (yerel kopya veya 'yazgi-yerel' dalı) HF'siz üretimi mümkün kılar.
+- Ölçümler: DNSMOS/süre/durağan saniye/hareket ölçülemedi (bölüm üretilmedi). Bölüm 3 senaryosu hazır (bolum03/).
+- Taha'ya Telegram ile tek erişim mesajı gönderildi.
+- Sonraki koşu: önce `python uretim3d/on_kontrol.py`; TAMAM ise Bölüm 3, değilse aynı kayıt (yeni mesaj yok, 2 kez gitti).

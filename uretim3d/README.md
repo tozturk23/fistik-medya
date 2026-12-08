@@ -34,3 +34,6 @@ Tamamen bulut ortamında, ücretsiz ve ticari kullanıma uygun araçlarla çalı
 - `birlestir2.py senaryo.json`: birlestir.py + kamera hareketi, Fıstık zıplaması, Bulut salınımı, kavram POP sembolü (`pop` seçeneği), 1920x1080. Sprite yolu: `SPRITE_DIR` veya `uretim3d/sprite`.
 - `kalite_kapisi.py video.mp4 --puanlar puanlar.tsv --baslik "..." --aciklama a.txt`: yayından önce ZORUNLU; çıkış 1 ise yayın yok. Eşikler ve hedefler: atolye/marka.md.
 - Ağ notu: huggingface.co engelliyse Yazgı kurulamaz (04.12'de oldu); PyPI ve GitHub erişilebilir.
+
+## 08.12.2026
+- `on_kontrol.py`: üretimden önce ZORUNLU. Yazgı TTS kaynağı yoksa (yerel `yazgi_yerel/`, `yazgi-yerel` dalı, huggingface.co) çıkış 1 -> bölüm üretilmez.
