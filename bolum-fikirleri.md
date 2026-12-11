@@ -26,6 +26,7 @@ Durum işaretleri: `[x]` yapıldı, `[ ]` sırada.
    - Özet: Rüzgâr Fıstık'ın yuvarlak kapısını uçurmuş; çayırda kare pencere, üçgen çatı ve sonunda yuvarlak kapıyı bulurlar.
    - 04.12.2026: üretilemedi (huggingface.co ağ engeli, Yazgı TTS kurulamadı). Ayrıntı: gelisim/uretim-gunlugu.md
    - 08.12.2026: yine üretilemedi (aynı engel). Ön kontrol kapısı eklendi: uretim3d/on_kontrol.py
+   - 11.12.2026: 3. kez üretilemedi (aynı engel). Shorts için dikey sahne kurulumu eklendi.
 
 4. [ ] **Şarkı: "Renk Renk Bulut"**
    - Kavram: renkleri şarkıyla pekiştirme

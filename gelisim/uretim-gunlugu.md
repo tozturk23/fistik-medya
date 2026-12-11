@@ -22,3 +22,10 @@
 - Ölçümler: DNSMOS/süre/durağan saniye/hareket ölçülemedi (bölüm üretilmedi). Bölüm 3 senaryosu hazır (bolum03/).
 - Taha'ya Telegram ile tek erişim mesajı gönderildi.
 - Sonraki koşu: önce `python uretim3d/on_kontrol.py`; TAMAM ise Bölüm 3, değilse aynı kayıt (yeni mesaj yok, 2 kez gitti).
+
+## 11.12.2026 Cuma: Bölüm 3 (Şekiller: Kayıp Kapı) 3. KEZ YAYINLANMADI
+- Neden: on_kontrol.py ENGEL (huggingface.co 403). Yazgı TTS yok; Whisper için openaipublic.azureedge.net ve modelscope da engelli. Kötü sesle yayın yapılmadı (1 numaralı şikayet).
+- Uygulanan iyileştirme (kod, test edildi): birlestir2.py 9:16 DİKEY SAHNE KURULUMU (`"dikey": true`): Shorts artık 16:9'dan kırpılmıyor, karakterler/sembol dikey kadraja yeniden yerleşiyor (1080x1920).
+- Ölçümler (13 sn sentetik ses testi): yatay 5,45 hareket/10 sn, durağan 3 sn, uzun durağan blok 0 (eski düzen bozulmadı); dikey 8,57/10 sn, durağan 1 sn, blok 0, neon 0. DNSMOS/süre: ölçülemedi (bölüm üretilmedi).
+- Taha'ya Telegram ile tek erişim mesajı gönderildi (3. hafta üst üste).
+- Sonraki koşu: önce `python uretim3d/on_kontrol.py`; TAMAM ise Bölüm 3 (uzun: birlestir2, Shorts: aynı senaryodan en iyi sahne `"dikey": true`).

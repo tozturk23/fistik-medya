@@ -31,7 +31,7 @@ Tamamen bulut ortamında, ücretsiz ve ticari kullanıma uygun araçlarla çalı
 - Müziğe göre kesme, ilk 3 saniye kancası, 9:16 Shorts kırpımı.
 
 ## 04.12.2026 eklemeleri
-- `birlestir2.py senaryo.json`: birlestir.py + kamera hareketi, Fıstık zıplaması, Bulut salınımı, kavram POP sembolü (`pop` seçeneği), 1920x1080. Sprite yolu: `SPRITE_DIR` veya `uretim3d/sprite`.
+- `birlestir2.py senaryo.json`: birlestir.py + kamera hareketi, Fıstık zıplaması, Bulut salınımı, kavram POP sembolü (`pop` seçeneği), 1920x1080. Shorts: json'a `"dikey": true` -> 1080x1920 ayrı dikey sahne (kırpma değil). Sprite yolu: `SPRITE_DIR` veya `uretim3d/sprite`.
 - `kalite_kapisi.py video.mp4 --puanlar puanlar.tsv --baslik "..." --aciklama a.txt`: yayından önce ZORUNLU; çıkış 1 ise yayın yok. Eşikler ve hedefler: atolye/marka.md.
 - Ağ notu: huggingface.co engelliyse Yazgı kurulamaz (04.12'de oldu); PyPI ve GitHub erişilebilir.
 

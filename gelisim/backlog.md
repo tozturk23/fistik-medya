@@ -14,7 +14,7 @@
 - [denendi-işe yarar, 04.12.2026 test] **KAVRAM POP VURGUSU**: birlestir2.py `pop` seçeneği; daire/kare/üçgen/nokta grubu 0->1,1->1 (0,3 sn), replik sonunda söner. Neon oranı 0.
 - [ ] Hareket yoğunluğunu 5-7 bandının ortasına çek (test 4,72): nesne girişleri ve Bulut'un şekle dönüşme animasyonu (tint değil gerçek biçim) eklenince ölç.
 - [ ] Whisper denetimi için HF'siz yol: openai-whisper (model indirme openaipublic) dene; faster-whisper HF'ye bağlı.
-- [ ] 9:16 Shorts sahne kurulumu: birlestir2'ye W,H=1080x1920 düzeni (karakterler dikey yerleşim), 16:9'dan kırpma yok.
+- [denendi-işe yarar, 11.12.2026 test] **9:16 SHORTS SAHNE KURULUMU**: birlestir2.py json'da `"dikey": true` -> 1080x1920 ayrı render (Bulut üstte, POP ortada, Fıstık altta, sprite 1,25 ölçek, arka plan dikeye yeniden yerleştirilir, kamera dikey eksende). 16:9 kırpma yok. Yatay düzen değişmedi (aynı 13 sn test: yatay 5,45/10 sn, 0 uzun durağan blok). Dikey 13 sn test: 8,57/10 sn (sık replikli sentetik test; büyük sprite daha çok piksel farkı). Gerçek Shorts'ta 7'yi aşarsa dikeyde kamera mikro kaymasını seyrelt (1,9 sn -> 2,6 sn).
 
 ## Pazar görevi: lisans doğrula ve dene
 - [elendi, 06.12] **Remotion**: lisansı doğrulandı (github.com/remotion-dev/remotion LICENSE.md); ücretsiz yalnız bireyler / ≤3 çalışanlı kâr amaçlı şirket / kâr amacı gütmeyen; kanal şirketleşirse ücretli lisans gerekir -> HyperFrames (Apache-2.0) tercih.
