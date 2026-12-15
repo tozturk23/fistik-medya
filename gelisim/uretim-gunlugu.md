@@ -29,3 +29,10 @@
 - Ölçümler (13 sn sentetik ses testi): yatay 5,45 hareket/10 sn, durağan 3 sn, uzun durağan blok 0 (eski düzen bozulmadı); dikey 8,57/10 sn, durağan 1 sn, blok 0, neon 0. DNSMOS/süre: ölçülemedi (bölüm üretilmedi).
 - Taha'ya Telegram ile tek erişim mesajı gönderildi (3. hafta üst üste).
 - Sonraki koşu: önce `python uretim3d/on_kontrol.py`; TAMAM ise Bölüm 3 (uzun: birlestir2, Shorts: aynı senaryodan en iyi sahne `"dikey": true`).
+
+## 15.12.2026 Salı: Bölüm 3 (Şekiller: Kayıp Kapı) 4. KEZ YAYINLANMADI
+- Neden: on_kontrol.py ENGEL (huggingface.co 403). 'yazgi-yerel' dalı yok, PyPI'de yazgi-tts yok. Kötü sesle yayın yapılmadı (1 numaralı şikayet).
+- Uygulanan iyileştirme (kod, test edildi): uretim3d/hf_katman.py: HyperFrames saydam kavram katmanı (sembol pop + süzülme + yaprak), birlestir2 çıktısına sahne zamanında bindirilir.
+- Ölçümler (bolum02 12 sn kesit, 2 kavram): hareket 0,83 -> 2,50/10 sn; durağan 9 -> 8 sn; neon 0; senkron < 1 kare. DNSMOS/süre: ölçülemedi (bölüm üretilmedi).
+- Taha'ya Telegram ile tek erişim mesajı (4. hafta).
+- Sonraki koşu: önce `python uretim3d/on_kontrol.py`; TAMAM ise Bölüm 3: birlestir2 -> hf_katman (şekil anları) -> kalite_kapisi.

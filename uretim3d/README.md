@@ -32,6 +32,7 @@ Tamamen bulut ortamında, ücretsiz ve ticari kullanıma uygun araçlarla çalı
 
 ## 04.12.2026 eklemeleri
 - `birlestir2.py senaryo.json`: birlestir.py + kamera hareketi, Fıstık zıplaması, Bulut salınımı, kavram POP sembolü (`pop` seçeneği), 1920x1080. Shorts: json'a `"dikey": true` -> 1080x1920 ayrı dikey sahne (kırpma değil). Sprite yolu: `SPRITE_DIR` veya `uretim3d/sprite`.
+- `hf_katman.py girdi.mp4 cikti.mp4 --kavram daire:12.5:0.6`: HyperFrames saydam kavram katmanı (sembol pop + süzülme + yaprak, yazı yok) birlestir2 çıktısına bindirilir. Kurulum: `cd $HF_DIZIN && npm i hyperframes gsap` (varsayılan /tmp/claude-0/hf).
 - `kalite_kapisi.py video.mp4 --puanlar puanlar.tsv --baslik "..." --aciklama a.txt`: yayından önce ZORUNLU; çıkış 1 ise yayın yok. Eşikler ve hedefler: atolye/marka.md.
 - Ağ notu: huggingface.co engelliyse Yazgı kurulamaz (04.12'de oldu); PyPI ve GitHub erişilebilir.
 
