@@ -36,3 +36,10 @@
 - Ölçümler (bolum02 12 sn kesit, 2 kavram): hareket 0,83 -> 2,50/10 sn; durağan 9 -> 8 sn; neon 0; senkron < 1 kare. DNSMOS/süre: ölçülemedi (bölüm üretilmedi).
 - Taha'ya Telegram ile tek erişim mesajı (4. hafta).
 - Sonraki koşu: önce `python uretim3d/on_kontrol.py`; TAMAM ise Bölüm 3: birlestir2 -> hf_katman (şekil anları) -> kalite_kapisi.
+
+## 18.12.2026 Cuma: Bölüm 3 (Şekiller: Kayıp Kapı) 5. KEZ YAYINLANMADI
+- Neden: on_kontrol.py ENGEL (huggingface.co 403, ağ politikası). 'yazgi-yerel' dalı yok. Kötü sesle yayın yapılmadı (1 numaralı şikayet: "Türkçe ses kötü").
+- Uygulanan iyileştirme (kod, test edildi): uretim3d/arkaplan_yuva.py YENİ MEKÂN (kapısı kayıp yuvarlak kovuklu yuva ağacı + göl kenarı); bolum03/senaryo.json buna bağlandı. Blender'sız kurulum: `pip install bpy` (render 17 sn).
+- Ölçümler (15,4 sn birlestir2 testi, bolum02 sesinden 4 replik): yuva 4,57 hareket/10 sn, durağan 3 sn, uzun blok 0, neon 0, senkron < 1 kare; aynı test çayırda 5,22/10 sn, durağan 4 sn. DNSMOS/süre: ölçülemedi (bölüm üretilmedi).
+- Taha'ya Telegram ile tek erişim mesajı (5. hafta): ortam ağ ayarına huggingface.co izni veya 'yazgi-yerel' dalı.
+- Sonraki koşu: önce `python uretim3d/on_kontrol.py`; TAMAM ise Bölüm 3: birlestir2 (yuva arka planı) -> hf_katman -> kalite_kapisi. Backlog 4 (yuva mekânında hareket 5+).

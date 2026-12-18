@@ -98,3 +98,4 @@ Durum işaretleri: `[x]` yapıldı, `[ ]` sırada.
 - Bölüm 2 (Kaç Tane Fındık?): yayına alınacak: guMsOfHWpK4, 01.12.2026 Salı 18:00 (ses lisansı netleşmeden public yapılmaz)
 - Bölüm 2 Shorts: yayına alınacak: _vLQ0ePv0jQ, 01.12.2026 Salı 18:00 sonrası (aynı ses koşulu)
 - Ses notu: 30.11 sonrası varsayılan ses Yazgı TTS (Apache-2.0). Coqui yalnız yedek.
+- 18.12.2026 Cuma: Bölüm 3 5. kez yayınlanamadı (aynı erişim engeli); yeni yuva+göl mekânı hazır.

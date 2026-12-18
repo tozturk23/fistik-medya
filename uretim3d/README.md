@@ -18,6 +18,7 @@ Tamamen bulut ortamında, ücretsiz ve ticari kullanıma uygun araçlarla çalı
 ## Akış
 1. `karakter.py -- fistik sprite/` ve `-- bulut sprite/`: sprite kütüphanesi (saydam PNG; nefes 12 kare x ağız 3 x göz 2, Fıstık zıplama 12 kare). Hazır olanlar `sprite/` klasöründe, karakter değişmedikçe yeniden render gerekmez (~40 dk).
 2. `arkaplan.py -- cikti.png`: sahne başına bir kez arka plan (~1,5 dk). Yeni mekân = yeni arka plan scripti.
+   - `arkaplan_yuva.py -- cikti.png` (18.12.2026): Bölüm 3 mekânı, kapısı kayıp kovuklu yuva ağacı + göl kenarı. Blender yoksa `pip install bpy` yeterli (~17 sn render).
 3. `say.py metin.txt onek`: her satır bir wav.
 4. `birlestir.py senaryo.json`: sprite + arka plan + ses -> mp4. Ağız ses şiddetine göre açılır, göz kırpma ve nefes otomatik. 18 sn video ~5 sn'de birleşir.
 
